@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "files": [
+    ".gitignore",
+    "SKILL.md",
+    "package-manifest.json",
+    "references/backend-capabilities.md",
+    "references/packaging.md",
+    "references/standalone.md",
+    "references/studio-android.md",
+    "references/studio-setup.md",
+    "scripts/JdiDebugger.java",
+    "scripts/JdiExpression.java",
+    "scripts/JdiParser.java",
+    "scripts/debugger.py",
+    "scripts/package_skill.py",
+    "scripts/setup_studio.py",
+    "scripts/test_debugger.py",
+    "scripts/test_enhanced_jdi.py",
+    "scripts/test_package_skill.py",
+    "scripts/test_setup_studio.py"
+  ]
+}

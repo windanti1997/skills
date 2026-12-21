@@ -1,0 +1,33 @@
+# Runtime, interpreter and test caches
+__pycache__/
+*.py[cod]
+*.class
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+server.json
+forward.json
+
+# Local OS / IDE metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Temporary files, local environments and build outputs
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*~
+.venv/
+venv/
+.gradle/
+build/
+dist/
+*.zip
