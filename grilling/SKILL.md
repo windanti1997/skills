@@ -1,12 +1,10 @@
 ---
 name: grilling
-description: Grill the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.
+description: 用户明确要求逐题访谈、反向质询或通过追问挑战方案时使用。普通方案咨询直接回答。
 ---
 
-Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.
+# 方案质询
 
-Ask the questions one at a time, waiting for feedback on each question before continuing. Asking multiple questions at once is bewildering.
+先查已有事实，从最能改变方案的未决选择开始。一次问一个问题，给出建议和主要代价，等待回答后再推进依赖它的分支。跳过已解决或无关问题。
 
-If a *fact* can be found by exploring the codebase, look it up rather than asking me. The *decisions*, though, are mine — put each one to me and wait for my answer.
-
-Do not enact the plan until I confirm we have reached a shared understanding.
+用户要求结束、总结或转入实施时，按最新要求处理。访谈本身不授权修改项目。

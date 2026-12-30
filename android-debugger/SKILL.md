@@ -1,6 +1,6 @@
 ---
 name: android-debugger
-description: 调试 Android Java/Kotlin App/SDK。用户要求 debug、断点/单步、附加进程、表达式求值或赋值、日志断点、变量/调用栈/线程检查，或排查崩溃、ANR、卡顿、空值、生命周期与并发异常且需运行时证据时使用；也用于 JDWP/JDI、Studio MCP 插件安装/验证。未指定后端时优先检查 Studio，版本/插件未就绪先询问；无 Studio 默认 JDI。明确选择独立 JDI 时跳过 Studio 检查。纯编译、纯静态、UI 自动化及其他平台不使用。
+description: Android Java/Kotlin 真机或模拟器运行时调试，包括断点、附加进程、变量、线程及 Studio MCP 或独立 JDI 配置。纯编译和静态分析无需调用。
 metadata:
   version: "1.1.2"
 ---

@@ -16,7 +16,7 @@ Copy this folder to a supported skills directory, for example:
 
 ## Use
 
-Ask the agent to use `route-lock-guardian` before planning, continuing, implementing, reviewing, dogfooding, or releasing a long-running project.
+Use this skill when explicitly establishing or checking project boundaries, retired decisions, permissions or release gates.
 
 ## Included assets
 

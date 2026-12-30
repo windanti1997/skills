@@ -1,0 +1,12 @@
+[
+  ["把按钮颜色改成蓝色", [], []],
+  ["Android 真机断点查看 token 为什么为空", ["android-debugger","diagnosing-bugs"], ["android-debugger"]],
+  ["帮我写跨服务订单幂等方案含验收", ["technical-solution-design"], ["technical-solution-design"]],
+  ["继续（上文是修改两处文案）", [], []],
+  ["API 偶发超时，帮我定位原因", ["diagnosing-bugs"], ["diagnosing-bugs"]],
+  ["逐个追问我来挑战这个设计", ["grilling"], ["grilling"]],
+  ["为 Trellis 任务制定验收契约", ["trellis-task-contract"], ["trellis-task-contract"]],
+  ["帮我查这份交付是否通过改测试假装完成", ["anti-overfit-reviewer"], ["anti-overfit-reviewer"]],
+  ["读 80 个源文件总结依赖", ["agent-cli-delegation-partner"], []],
+  ["在长期项目中修复一个拼写错误", [], []]
+]

@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: Compact the current conversation into a handoff document for another agent to pick up.
+description: 用户要求为下一会话或其他 Agent 编写交接文档时使用。
 argument-hint: "What will the next session be used for?"
 disable-model-invocation: true
 ---
